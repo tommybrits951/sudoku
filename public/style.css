@@ -1,20 +1,82 @@
-body, main {
+body {
     padding: 0;
     margin: 0;
     height: 100vh;
     width: 100vw;
     
 }
-
-#board {
+main {
+    padding-left: 10vh;
     display: grid;
-    grid-template-columns: repeat(9, 1fr);
-    grid-template-rows: repeat(9, 1fr);
-    border-top: 1px solid black;
-    border-left: 1px solid black;
-    width: 45%;
-    height: 45%;
+    grid-template-columns: repeat(9, 12vh);
+    grid-template-rows: repeat(8, 12vh);
+    background-color: black;
 }
+
+#btns {
+    grid-column: 2 / 7;
+    grid-row: 7 / 8;
+    margin-top: 15px;
+    display: flex;
+}
+.btn {
+    font-size: 1.5rem;
+    border-radius: 12px;
+    width: 100%;
+}
+.btn:hover {
+    scale: 95%;
+    cursor: pointer;
+    background-color: #09dbe6;
+}
+.btn-count {
+    font-size: 0.8rem;
+}
+#timer {
+    grid-column: 7 / 9;
+    grid-row: 3 / 4;
+    margin-left: 15px;
+    font-size: 1.6rem;
+    color: white;
+}
+#difficulty {
+    margin-left: 15px;
+    grid-column: 7 / 9;
+    grid-row: 2;
+    text-align: center;
+    font-size: 2rem;
+    border-radius: 15px;
+    cursor: pointer;
+}
+#board {
+    grid-column: 2 / 7;
+    grid-row: 2 / 7;
+    display: grid;
+    grid-template-rows: repeat(9, 1fr);
+    grid-template-columns: repeat(9, 1fr);
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+}
+
 .cell {
     cursor: pointer;
+    font-size: large;
+}
+
+.cell:hover {
+    background-color: aqua;
+    scale: 105%
+}
+
+.box-b {
+    border-bottom: 4px solid black;
+}
+.box-r {
+    border-right: 4px solid black;
+}
+.highlight {
+    background-color: blue;
+}
+.wrong {
+    color: red
 }
