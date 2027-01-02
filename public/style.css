@@ -19,10 +19,31 @@ main {
     margin-top: 15px;
     display: flex;
 }
+#actionBtns {
+    grid-row: 4 / 6;
+    grid-column: 7 / 9;
+    display: flex;
+    padding: 12px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#actionBtns > button {
+    background-color: #434242;
+    border-radius: 15px;
+    font-size: 2rem;
+    width: 100%;
+    color: white;
+    cursor: pointer;
+}
+#actionBtns > button:hover {
+    scale: 105%;
+}
 .btn {
     font-size: 1.5rem;
     border-radius: 12px;
     width: 100%;
+    color: white;
+    background-color: #2a2a2a;
 }
 .btn:hover {
     scale: 95%;
@@ -61,11 +82,11 @@ main {
 .cell {
     cursor: pointer;
     font-size: large;
+    background-color: white;
 }
 
 .cell:hover {
     background-color: aqua;
-    scale: 105%
 }
 
 .box-b {
@@ -74,9 +95,36 @@ main {
 .box-r {
     border-right: 4px solid black;
 }
+.given {
+    font-weight: bold;
+    background-color: #e8e8e8;
+}
 .highlight {
-    background-color: blue;
+    background-color: #cfe8ff;
+}
+.same-value {
+    background-color: #9ecbff;
+}
+.selected {
+    background-color: lightblue;
+    outline: 2px solid #1a73e8;
 }
 .wrong {
-    color: red
+    color: red;
+}
+.correct {
+    color: green;
+}
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    scale: 100%;
+    background-color: white;
+}
+#message {
+    grid-column: 7 / 9;
+    grid-row: 4 / 5;
+    margin-left: 15px;
+    font-size: 1.4rem;
+    color: #09dbe6;
 }
